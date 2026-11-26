@@ -38,4 +38,4 @@ format pesan 4.1, kompresi nama 4.1.4. Wasit: `dnspython`
 
 - [x] Semua uji irisan 1–3 hijau.
 - [x] README.md + CATATAN.md lengkap.
-- [ ] Terbit di github.com/h0c0de/build-your-own-dns-python
+- [x] Terbit di github.com/h0c0de/build-your-own-dns-python
